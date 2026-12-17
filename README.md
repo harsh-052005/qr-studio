@@ -1,5 +1,7 @@
 # QR Studio
 
+[Open QR Studio](https://harsh-052005.github.io/qr-studio/)
+
 Design QR codes for websites, text, Wi-Fi, email, WhatsApp, contacts, and social profiles. Customize colors, patterns, corner shapes, logos, and frames, then export PNG, SVG, or PDF.
 
 ## How it works
@@ -30,3 +32,5 @@ Built with Next.js, TypeScript, Tailwind CSS, Framer Motion, Lucide, QR Code Sty
 ## License
 
 [QR Studio license](LICENSE) · Copyright © 2026 Harsh Sinha. All rights reserved.
+
+Pushes to `main` trigger [the GitHub Pages workflow](.github/workflows/pages.yml).
